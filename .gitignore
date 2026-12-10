@@ -3,7 +3,6 @@
 node_modules
 public
 prof
-docs/
 tsconfig.tsbuildinfo
 .obsidian
 .quartz-cache
